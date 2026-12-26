@@ -1,0 +1,20 @@
+{
+  "name": "pytest_test_categories",
+  "package": "pytest-test-categories",
+  "version": "1.0.0",
+  "title": "مكتبة pytest_test_categories للغة APL",
+  "description": "مكتبة pytest_test_categories للغة APL. كلمات عربية للغة APL تلف حزمة pytest_test_categories.",
+  "entry": "pytest_test_categories_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pytest-test-categories"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pytest_test_categories"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_test_categories"
+}
